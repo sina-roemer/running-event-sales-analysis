@@ -2,6 +2,10 @@
 
 > **Synthetic data — illustrative portfolio project, not historical Hikimus results.**
 
+## Public repository
+
+https://github.com/sina-roemer/running-event-marketing-sql-work-sample
+
 ## Business question
 
 Which marketing channels bring the most attributed registrations across a series of running events, and how do click-through rate, visit-to-registration conversion, and cost per registration differ by channel?
