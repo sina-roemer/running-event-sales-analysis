@@ -38,7 +38,7 @@ python generate_data.py
 python analyze.py
 ```
 
-`generate_data.py` writes `data/marketing_performance.csv` using seed `20261206`. `analyze.py` runs the queries in `analysis.sql` with DuckDB and creates the channel chart, one-page PDF, and application description under `outputs/`. The chart and written findings are generated from the SQL result.
+`generate_data.py` writes `data/marketing_performance.csv` using seed `20261206`. `analyze.py` runs the queries in `analysis.sql` with DuckDB and creates the channel chart, three-page PDF, SQL result screenshot, code excerpt screenshots, and application description under `outputs/`. The chart, result table, and findings are generated from the SQL result. The GitHub repository screenshot is a captured project-platform view included under `outputs/screenshots/`.
 
 ## SQL results
 
