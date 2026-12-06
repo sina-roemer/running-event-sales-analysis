@@ -181,41 +181,41 @@ def create_pdf(channel_results, event_count):
     draw_channel_chart(chart_ax, channel_results)
     chart_ax.set_xlabel("Attributed registrations", fontsize=8, labelpad=5)
 
-    add_rounded_box(fig, 0.08, 0.31, 0.84, 0.09, "#F2F6FA")
-    fig.text(0.105, 0.376, "SQL-DERIVED FINDING", fontsize=8, color="#197C78", weight="bold")
+    add_rounded_box(fig, 0.08, 0.295, 0.84, 0.11, "#F2F6FA")
+    fig.text(0.12, 0.38, "SQL-DERIVED FINDING", fontsize=8, color="#197C78", weight="bold")
     fig.text(
-        0.105,
-        0.345,
-        textwrap.fill(finding, width=108),
+        0.12,
+        0.349,
+        textwrap.fill(finding, width=102),
         fontsize=8.5,
         color="#26384A",
         linespacing=1.35,
         va="top",
     )
 
-    add_rounded_box(fig, 0.08, 0.185, 0.84, 0.105, "#FFFFFF", edgecolor="#C9D6E2")
+    add_rounded_box(fig, 0.08, 0.16, 0.84, 0.12, "#FFFFFF", edgecolor="#C9D6E2")
     fig.text(
-        0.105,
-        0.264,
+        0.12,
+        0.25,
         "PRACTICAL NEXT-STEP HYPOTHESIS",
         fontsize=8,
         color="#3569A8",
         weight="bold",
     )
     fig.text(
-        0.105,
-        0.235,
-        textwrap.fill(hypothesis, width=108),
+        0.12,
+        0.22,
+        textwrap.fill(hypothesis, width=102),
         fontsize=8.5,
         color="#26384A",
         linespacing=1.35,
         va="top",
     )
 
-    add_rounded_box(fig, 0.08, 0.055, 0.84, 0.105, "#FFF7ED", edgecolor="#F1D4B5")
+    add_rounded_box(fig, 0.08, 0.03, 0.84, 0.115, "#FFF7ED", edgecolor="#F1D4B5")
     fig.text(
-        0.105,
-        0.134,
+        0.12,
+        0.116,
         "DATA DISCLOSURE",
         fontsize=8,
         color="#9B4D20",
@@ -227,9 +227,9 @@ def create_pdf(channel_results, event_count):
         "campaign results. This analysis was created as an independent work sample."
     )
     fig.text(
-        0.105,
-        0.107,
-        textwrap.fill(disclosure, width=108),
+        0.12,
+        0.091,
+        textwrap.fill(disclosure, width=102),
         fontsize=8,
         color="#69452E",
         linespacing=1.35,
